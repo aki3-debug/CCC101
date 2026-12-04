@@ -16,7 +16,8 @@ void main() {
         {
             padecio = padecio -2;
         }
-    if (padecio==0)
+    
+        if (padecio==0)
     printf("The number %d is even.\n", ashley);
     else
     printf("The number %d is odd.\n", ashley);

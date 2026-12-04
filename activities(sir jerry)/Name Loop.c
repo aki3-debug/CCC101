@@ -7,7 +7,7 @@ void gotoxy(int x, int y) {
     SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), c);
 }
 
-int main() {
+void main() {
     char name[] = "Ashley Padecio";
     int x, y;
 
@@ -44,5 +44,4 @@ int main() {
     gotoxy(0, 40);
     getchar();
 
-    return 0;
 }
